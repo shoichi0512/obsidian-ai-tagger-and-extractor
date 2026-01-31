@@ -1,0 +1,11 @@
+{
+	"id": "ai-tagger-and-linker",
+	"name": "AI Auto-Tag & Link",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Auto-generate Tags and Related Links using AI (Gemini, OpenAI, Local LLM). Features interactive mode, batch processing, and vision support.",
+	"author": "VentVelt",
+	"authorUrl": "https://github.com/shoichi0512",
+	"fundingUrl": "https://buymeacoffee.com/ventvelt",
+	"isDesktopOnly": false
+}

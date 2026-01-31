@@ -1,0 +1,13 @@
+{
+  "uiLanguage": "ja",
+  "provider": "other",
+  "apiKey": "",
+  "model": "gpt-oss:20b",
+  "baseUrl": "http://localhost:11434/v1",
+  "keywordCount": 10,
+  "language": "Japanese",
+  "relatedPropertyName": "related keyword",
+  "interactiveMode": true,
+  "useVision": false,
+  "generateMode": "both"
+}
